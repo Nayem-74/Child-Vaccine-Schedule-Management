@@ -1,0 +1,14 @@
+# Compiled Java files
+bin/
+*.class
+
+# Local runtime CSV data
+vaccines.csv
+
+# Eclipse workspace metadata
+.settings/
+.metadata/
+
+# OS files
+.DS_Store
+Thumbs.db
