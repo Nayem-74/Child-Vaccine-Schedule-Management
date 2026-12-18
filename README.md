@@ -35,7 +35,6 @@ Child-Vaccine-Schedule-Management/
 ├── .gitignore
 ├── .project
 ├── README.md
-├── screenshots/
 └── src/
     ├── main/
     │   └── Main.java
@@ -61,13 +60,4 @@ Child-Vaccine-Schedule-Management/
 ```bash
 javac -d bin src/model/*.java src/service/*.java src/ui/*.java src/main/*.java
 java -cp bin main.Main
-```
-
----
-
-## Screenshots
-> Add screenshots of your running `JFrame` window into the `screenshots/` folder and link them below:
-```markdown
-![Main GUI](screenshots/main-gui.png)
-![Reminder Alert](screenshots/reminder-popup.png)
 ```
